@@ -1,0 +1,8 @@
+{
+  "dev": {
+    "run": "cargo run"
+  },
+  "database": "spacetime-basic-rs-4brcb",
+  "module-path": "./spacetimedb",
+  "server": "local"
+}
